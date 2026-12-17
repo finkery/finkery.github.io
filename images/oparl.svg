@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420" font-family="Arial, Helvetica,sans-serif"><title>OPARL | Optimistic exploration and pessimistic utilization</title><defs><marker id="tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5 0 10Z" fill="#62768d"/></marker></defs><rect width="720" height="420" fill="#fbfcff"/>
+<rect x="23" y="22" width="327" height="374" rx="15" fill="#e5f0ff" stroke="none" stroke-width="2"/>
+<text x="186" y="66" text-anchor="middle" fill="#2167ad" font-size="27" font-weight="600">Optimistic actor</text>
+<path d="M56 102h261" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M56 139h261" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M56 176h261" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M56 213h261" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M56 250h261" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M56 287h261" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M56 324h261" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M56 102v222" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M93 102v222" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M130 102v222" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M167 102v222" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M204 102v222" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M241 102v222" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M278 102v222" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M315 102v222" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="101" y="195" width="33" height="33" rx="4" fill="#bacbd9" stroke="none" stroke-width="2"/>
+<rect x="156" y="242" width="33" height="33" rx="4" fill="#bacbd9" stroke="none" stroke-width="2"/>
+<rect x="229" y="164" width="33" height="33" rx="4" fill="#bacbd9" stroke="none" stroke-width="2"/>
+<path d="M68 288C73 244 58 145 107 135S193 120 187 193S217 320 277 277S333 203 308 140" fill="none" stroke="#2167ad" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M68 288Q185 329 138 194T227 130" fill="none" stroke="#2167ad" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 9" opacity=".55"/>
+<path d="M68 288Q154 320 198 292T308 140" fill="none" stroke="#2167ad" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 9" opacity=".55"/>
+<circle cx="68" cy="288" fill="#2167ad" r="11" stroke="#fff" stroke-width="4"/>
+<circle cx="308" cy="140" fill="#e69932" r="14" stroke="#fff" stroke-width="4"/>
+<text x="186" y="369" text-anchor="middle" fill="#243c57" font-size="26" font-weight="600">Exploration</text>
+<rect x="368" y="22" width="327" height="374" rx="15" fill="#def4ec" stroke="none" stroke-width="2"/>
+<text x="531" y="66" text-anchor="middle" fill="#087d74" font-size="27" font-weight="600">Pessimistic actor</text>
+<path d="M401 102h261" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M401 139h261" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M401 176h261" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M401 213h261" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M401 250h261" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M401 287h261" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M401 324h261" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M401 102v222" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M438 102v222" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M475 102v222" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M512 102v222" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M549 102v222" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M586 102v222" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M623 102v222" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M660 102v222" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="446" y="195" width="33" height="33" rx="4" fill="#bacbd9" stroke="none" stroke-width="2"/>
+<rect x="501" y="242" width="33" height="33" rx="4" fill="#bacbd9" stroke="none" stroke-width="2"/>
+<rect x="574" y="164" width="33" height="33" rx="4" fill="#bacbd9" stroke="none" stroke-width="2"/>
+<path d="M413 288 C477 287 493 188 541 160S599 115 653 140" fill="none" stroke="#087d74" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="413" cy="288" fill="#087d74" r="11" stroke="#fff" stroke-width="4"/>
+<circle cx="653" cy="140" fill="#e69932" r="14" stroke="#fff" stroke-width="4"/>
+<text x="531" y="369" text-anchor="middle" fill="#243c57" font-size="26" font-weight="600">Utilization</text>
+</svg>

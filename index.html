@@ -1,177 +1,273 @@
-<!DOCTYPE html>
-<html lang="en">
-
+<!doctype html>
+<html lang="en" data-theme="light">
 <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-    <meta name="description" content="Academic Webpage" />
-    <meta name="author" content="senli1073" />
-    <title id="title"></title>
-
-    <!-- Icon -->
-    <link rel="icon" type="image/x-icon" href="static/assets/favicon.ico" />
-
-    <!-- Bootstrap icons-->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css" rel="stylesheet" />
-
-    <!-- Google fonts-->
-    <link rel="preconnect" href="https://fonts.gstatic.com" />
-    <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,600;1,600&amp;display=swap"
-        rel="stylesheet" />
-    <link
-        href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,300;0,500;0,600;0,700;1,300;1,500;1,600;1,700&amp;display=swap"
-        rel="stylesheet" />
-    <link href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,400;1,400&amp;display=swap"
-        rel="stylesheet" />
-
-    <!-- Core theme CSS (includes Bootstrap)-->
-    <link type="text/css" href="static/css/styles.css" rel="stylesheet" />
-    <link type="text/css" href="static/css/main.css" rel="stylesheet" />
-
-    <!-- Bootstrap core JS-->
-    <script type="text/javascript" src="static/js/bootstrap.bundle.min.js"></script>
-
-    <!-- For Compatability -->
-    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
-    
-    <!-- Markdown -->
-    <script type="text/javascript" src="static/js/marked.min.js"></script>
-
-    <!-- Mathematics -->
-    <script>
-        // See https://docs.mathjax.org/en/latest/index.html for more details.
-        MathJax = {
-            tex: {
-                packages: {},              // extensions to use
-                inlineMath: [              // start/end delimiter pairs for in-line math
-                    ['$', '$'],
-                    ['\\(', '\\)']
-                ],
-                displayMath: [             // start/end delimiter pairs for display math
-                    ['$$', '$$'],
-                    ['\\[', '\\]']
-                ],
-                processEscapes: false,      // use \$ to produce a literal dollar sign
-                processEnvironments: true, // process \begin{xxx}...\end{xxx} outside math mode
-                processRefs: true,         // process \ref{...} outside of math mode
-                digits: /^(?:[0-9]+(?:\{,\}[0-9]{3})*(?:\.[0-9]*)?|\.[0-9]+)/,    // pattern for recognizing numbers
-                tags: 'all',              // or 'ams' or 'all'
-                tagSide: 'right',          // side for \tag macros
-                tagIndent: '0.8em',        // amount to indent tags
-                useLabelIds: true,         // use label name rather than tag for ids
-                maxMacros: 10000,          // maximum number of macro substitutions per expression
-                maxBuffer: 5 * 1024,       // maximum size for the internal TeX string (5K)
-                // baseURL:                   // URL for use with links to tags (when there is a <base> tag in effect)
-                // (document.getElementsByTagName('base').length === 0) ? '' : String(document.location).replace(/#.*$/, ''),
-                formatError:               // function called when TeX syntax errors occur
-                    (jax, err) => jax.formatError(err)
-            }
-        };
-    </script>
-    <script type="text/javascript" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
-    <script type="text/javascript" id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
-    
-    <!-- Core JS-->
-    <script type="text/javascript" src="static/js/scripts.js"></script>
-    <script type="text/javascript" src="static/js/js-yaml.min.js"></script>
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zhecheng Shi (史哲成) · Academic Homepage</title>
+  <meta name="description" content="Zhecheng Shi’s research on robot learning, federated learning and visual world models. Publications, preprints, research projects and CV.">
+  <meta name="author" content="Zhecheng Shi">
+  <link rel="icon" type="image/svg+xml" href="images/mark.svg">
+  <link rel="preload" href="fonts/inter-400.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script>
+    try {
+      if (localStorage.getItem('zs-lang') === 'zh-CN') document.documentElement.lang = 'zh-CN';
+      if (localStorage.getItem('zs-mode') === 'dark') document.documentElement.dataset.theme = 'dark';
+    } catch {}
+  </script>
+  <script src="main.js" defer></script>
 </head>
-
-<body id="page-top">
-    <!-- Navigation-->
-    <nav class="header navbar navbar-expand-lg navbar-light fixed-top shadow-sm" id="mainNav">
-        <div class="container px-5">
-            <a id="page-top-title" class="navbar-brand fw-bold" href="#page-top"></a>
-            <!-- <a href="#page-top"><img src="static/assets/img/CUMT_LOGO.svg" style="width: 11rem;"></a> -->
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive"
-                aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
-                MENU
-                <i class="bi-list"></i>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarResponsive">
-                <ul class="navbar-nav ms-auto me-4 my-3 my-lg-0">
-                    <li class="nav-item">
-                        <a class="nav-link me-lg-3" href="#page-top">HOME</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link me-lg-3" href="#publications">PUBLICATIONS</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link me-lg-3" href="#awards">AWARDS</a>
-                    </li>
-
-                </ul>
-            </div>
-        </div>
-    </nav>
-
-    <!-- Top Section -->
-    <section class="top-section" style="background-image: url('static/assets/img/background.jpeg');">
-        <div class="top-section-content">
-            <div class="container px-5">
-                <h2 id="top-section-bg-text" class="text-white display-3 lh-1 font-alt"></h2>
-            </div>
-        </div>
-    </section>
-    <!-- Top Section -->
-
-    <!-- Photo -->
-    <div class="container px-5">
-        <div id="avatar">
-            <img class="shadow" src="static/assets/img/photo.png">
-        </div>
+<body id="top">
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" style="position:absolute"><symbol id="i-person" viewBox="0 0 24 24"><circle cx="12" cy="7.5" r="4.25"/><path d="M4 21v-1.6a5.8 5.8 0 0 1 5.8-5.8h4.4a5.8 5.8 0 0 1 5.8 5.8V21"/></symbol><symbol id="i-news" viewBox="0 0 24 24"><path d="M3 9v6h4l12 4V5L7 9zm4 0v6m-2 0 2 6h3l-1.7-5.5M21 10q2 2 0 4"/></symbol><symbol id="i-books" viewBox="0 0 24 24"><path d="M3 4h4v16H3zM7 4h4v16H7zm6 1 4-1 4 15-4 1zM3 8h4M7 16h4m4-4.5 3.8-1"/></symbol><symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6C8.5 3.7 5.2 3.5 2 4.5v14c3.4-1.1 6.7-.7 10 1.5 3.3-2.2 6.6-2.6 10-1.5v-14c-3.2-1-6.5-.8-10 1.5V20"/></symbol><symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H5.5A1.5 1.5 0 0 0 4 3.5v17A1.5 1.5 0 0 0 5.5 22h13a1.5 1.5 0 0 0 1.5-1.5V8zM14 2v6h6M8 12h8M8 16h6"/></symbol><symbol id="i-cap" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5zM5 11v5q7 6 14 0v-5M22 9v7"/></symbol><symbol id="i-work" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M8 7V5q0-2 2-2h4q2 0 2 2v2M2 12q10 4 20 0m-10 1v3"/></symbol><symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 8 6.4q1 .8 2 0L21 6"/></symbol><symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .7C5.7.7.6 5.8.6 12.1c0 5 3.3 9.3 7.8 10.8.6.1.8-.2.8-.5v-2.1c-3.2.7-3.9-1.3-3.9-1.3-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.1.1 1.7 1.2 1.7 1.2 1 1.7 2.6 1.2 3.3.9.1-.7.4-1.2.7-1.5-2.5-.3-5.2-1.3-5.2-5.6 0-1.3.4-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.3-5.2 5.6.4.4.8 1.1.8 2.1v3c0 .4.2.7.8.6 4.5-1.5 7.8-5.8 7.8-10.8C23.4 5.8 18.3.7 12 .7Z"/></symbol><symbol id="i-orcid" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10.5" fill="#87b526" stroke="none"/><path stroke="white" stroke-width="1.7" d="M7.6 10v7m0-10v.1M11 8v9h2.5a4.5 4.5 0 0 0 0-9z"/></symbol><symbol id="i-dblp" viewBox="0 0 24 24"><path fill="#4485b4" stroke="none" d="M2 4 10 1l8 3v10l-8 3-8-3z"/><path stroke="none" fill="#ef982d" d="M10 10l5-2 7 3v10l-6 2-6-2z"/><path stroke="none" fill="#5b5063" d="m10 10 5-2 3 1.3V14l-8 3z"/></symbol><symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="2.7"/></symbol><symbol id="i-translate" viewBox="0 0 24 24"><path d="M2 5h12M8 2v3m3.5 0Q10 13.5 3 16M5 9q1.6 3.7 6.3 6.4M12 21l5-12 5 12m-8.3-4h6.6"/></symbol><symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.8 4.8l1.5 1.5m11.4 11.4 1.5 1.5m0-14.4-1.5 1.5M6.3 17.7l-1.5 1.5"/></symbol><symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/></symbol><symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol><symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol><symbol id="i-quote" viewBox="0 0 24 24"><path d="M9 5H3v7h4q0 4-4 6l1 2q6-2 6-9V6a1 1 0 0 0-1-1ZM20 5h-6v7h4q0 4-4 6l1 2q6-2 6-9V6a1 1 0 0 0-1-1Z"/></symbol><symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 5V4q0-2-2-2H4Q2 2 2 4v10q0 2 2 2h1"/></symbol><symbol id="i-zoom" viewBox="0 0 24 24"><circle cx="10.6" cy="10.6" r="7.4"/><path d="m16 16 5 5M7.5 10.5h6m-3-3v6"/></symbol><symbol id="i-award" viewBox="0 0 24 24"><path d="M8 13 6 22l6-3 6 3-2-9"/><circle cx="12" cy="8" r="6.3"/></symbol><symbol id="i-code" viewBox="0 0 24 24"><path d="m7 6-6 6 6 6m10-12 6 6-6 6m-3-15-4 18"/></symbol><symbol id="i-project" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="3"/><path d="M12 3v4M9 3h3M1 12v3m22-3v3M8 12v2m8-2v2M10 17h4"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5 11-11"/></symbol></svg>
+<a class="skip" href="#about"><span lang="en">Skip to content</span><span lang="zh-CN">跳到正文</span></a>
+<header class="sitebar">
+ <div class="wrap bar">
+    <a class="wordmark" href="#top" aria-label="Zhecheng Shi">Zhecheng Shi</a>
+    <nav id="links" aria-label="Main"><a href="#about"><span lang="en">About Me</span><span lang="zh-CN">关于我</span></a><a href="#news"><span lang="en">News</span><span lang="zh-CN">动态</span></a><a href="#publications"><span lang="en">Publications</span><span lang="zh-CN">论文</span></a><a href="#preprints"><span lang="en">Preprints</span><span lang="zh-CN">预印本</span></a><a href="#projects"><span lang="en">Projects</span><span lang="zh-CN">项目</span></a><a href="#education"><span lang="en">Education</span><span lang="zh-CN">教育</span></a><a href="#experience"><span lang="en">Experience</span><span lang="zh-CN">经历</span></a><a href="#contact"><span lang="en">Contact</span><span lang="zh-CN">联系</span></a></nav>
+    <div class="utilities">
+       <button type="button" class="language" id="language"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-translate"/></svg><span><span lang="en">中文</span><span lang="zh-CN">EN</span></span></button>
+       <button type="button" class="square" id="theme" aria-label="Dark mode"><span class="light"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-moon"/></svg></span><span class="dark"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-sun"/></svg></span></button>
+       <button type="button" class="square" id="hamburger" aria-controls="links" aria-expanded="false" aria-label="Menu"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-menu"/></svg><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-close"/></svg></button>
     </div>
-    <!-- Photo -->
-    
-    <!-- Home -->
-    <section class="bg-gradient-primary-to-secondary-light mt5 md5" id="home">
-        <div class="container px-5">
-            <header>
-                <h2 id="home-subtitle"> </h2>
-                <!-- <span class="bi bi-list"></span> -->
-            </header>
-            <div class="main-body" id="home-md"></div>
-        </div>
-    </section>
-    <!-- Home -->
-
-    <!-- Publications -->
-    <section class="bg-gradient-primary-to-secondary-gray mt5 md5" id="publications">
-        <div class="container px-5">
-            <header>
-                <h2 id="publications-subtitle"><i class="bi bi-file-text-fill"></i>&nbsp;PUBLICATIONS</h2>
-            </header>
-            <div class="main-body" id="publications-md"></div>
-
-        </div>
-    </section>
-    <!-- Publications  -->
-
-    <!-- Awards -->
-    <section class="bg-gradient-primary-to-secondary-light mt5 md5" id="awards">
-        <div class="container px-5">
-            <header>
-                <h2 id="awards-subtitle"><i class="bi bi-award-fill"></i>AWARDS </h2>
-            </header>
-            <div class="main-body" id="awards-md"></div>
-
-        </div>
-    </section>
-    <!-- Awards -->
-
-
-    <!-- Footer-->
-    <footer class="bg-bottom text-center py-5">
-        <div class="container px-5">
-            <div class="text-white-50 small">
-                <div id="copyright-text" class="mb-2"></div>
-                <a id="github-link" href="https://github.com/senli1073">Github</a>
-                <span class="mx-1">&middot;</span>
-                <a id="license-link" href="https://github.com/senli1073/senli1073.github.io/blob/main/LICENSE">License</a>
-            </div>
-        </div>
-    </footer>
-
-</body>
-
-</html>
+ </div>
+</header>
+<div class="wrap columns">
+ <aside class="profile" aria-labelledby="name">
+    <a href="images/zhecheng.jpg" data-full data-caption="portrait-caption" aria-label="Zhecheng Shi" class="portrait">
+      <span><img src="images/zhecheng.jpg" width="1080" height="1620" alt="Zhecheng Shi · 史哲成" fetchpriority="high"></span>
+    </a>
+    <template id="portrait-caption">Zhecheng Shi · 史哲成</template>
+    <div class="identity">
+      <h1 id="name">Zhecheng Shi <span>史哲成</span></h1>
+      <p class="job"><span lang="en">Robotics Algorithm Engineer</span><span lang="zh-CN">机器人算法工程师</span></p>
+      <p class="company">MatNgine</p>
+      <p class="city"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-pin"/></svg><span lang="en">Shanghai, China</span><span lang="zh-CN">中国 · 上海</span></p>
+    </div>
+    <div class="social">
+      <a href="mailto:finkery@gmail.com" class="send"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-mail"/></svg>finkery@gmail.com</a>
+      <a class="" href="https://github.com/finkery" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-github"/></svg>GitHub</a>
+      <a class="" href="https://orcid.org/0009-0001-8509-3247" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-orcid"/></svg>ORCID</a>
+      <a class="" href="https://dblp.org/pid/382/4318.html" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-dblp"/></svg>DBLP</a>
+      <a class="cv" href="Zhecheng-Shi-CV.pdf" target="_blank" rel="noopener" aria-label="Curriculum Vitae (PDF)"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-file"/></svg><span class="cv-long"><span lang="en">Curriculum Vitae</span><span lang="zh-CN">英文简历</span></span><span class="cv-short">CV</span><span class="pdf-label">PDF</span></a>
+    </div>
+ </aside>
+ <main id="main">
+  <section id="about">
+   <h2><span lang="en">About Me</span><span lang="zh-CN">关于我</span></h2>
+   <div lang="en">
+    <p>I’m <strong>Zhecheng Shi</strong>, a robotics algorithm engineer at <strong>MatNgine</strong> in Shanghai. I build dexterous robotic hands and study how robots learn to grasp and move objects by watching demonstrations.</p>
+    <p>My research brings together <strong>federated learning</strong>, <strong>robot learning</strong>, and <strong>visual world models</strong>. How can robots with different arms and cameras teach each other new skills without sharing their raw data?</p>
+    <p>I earned my B.Eng. in Computer Science and Technology from <a class="" href="https://english.neu.edu.cn/" target="_blank" rel="noopener noreferrer">Northeastern University</a> in 2026. As a research assistant at <a class="" href="https://www.hkust-gz.edu.cn/" target="_blank" rel="noopener noreferrer">HKUST (Guangzhou)</a>, I worked on 3D scene understanding and urban graph learning.</p>
+   </div>
+   <div lang="zh-CN">
+    <p>我是<strong>史哲成</strong>，现任上海 <strong>MatNgine</strong> 机器人算法工程师，主要参与灵巧手研发，研究如何让机器人通过观察示范学会操作物体。</p>
+    <p>我的研究方向包括<strong>联邦学习</strong>、<strong>机器人学习</strong>和<strong>视觉世界模型</strong>。我想弄清楚，当机械臂的构型和相机视角都不同时，机器人能否把原始数据留在本地，同时向彼此学习新的操作技能？</p>
+    <p>我于 2026 年获得<a class="" href="https://english.neu.edu.cn/" target="_blank" rel="noopener noreferrer">东北大学</a>计算机科学与技术专业工学学士学位，曾在<a class="" href="https://www.hkust-gz.edu.cn/" target="_blank" rel="noopener noreferrer">香港科技大学（广州）</a>担任研究助理，研究三维场景理解与城市图学习。</p>
+   </div>
+  </section>
+  <section id="news">
+   <h2><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-news"/></svg><span lang="en">News</span><span lang="zh-CN">近期动态</span></h2>
+   <ol class="timeline"><li><time datetime="2026-12"><span lang="en">Dec 2026</span><span lang="zh-CN">2026 年 12 月</span></time><div><span lang="en">Our paper <a href="#geofedgnn">GeoFedGNN</a> was accepted to the <strong>AAAI 2027</strong> Main Track.</span><span lang="zh-CN">我们的论文 <a href="#geofedgnn">GeoFedGNN</a> 被 <strong>AAAI 2027</strong> 主会录用。</span></div></li><li><time datetime="2026-07"><span lang="en">Jul 2026</span><span lang="zh-CN">2026 年 7 月</span></time><div><span lang="en">I joined <strong>MatNgine</strong> in Shanghai to work on dexterous robotic hands.</span><span lang="zh-CN">我加入 <strong>MatNgine</strong> 上海团队，参与灵巧手研发。</span></div></li><li><time datetime="2026-06"><span lang="en">Jun 2026</span><span lang="zh-CN">2026 年 6 月</span></time><div><span lang="en">Our work on 3D segmentation, <a href="#unidshift">UniD-Shift</a>, appeared at <strong>CVPR 2026 Findings</strong>.</span><span lang="zh-CN">我们的三维语义分割研究 <a href="#unidshift">UniD-Shift</a> 入选 <strong>CVPR 2026 Findings</strong>。</span></div></li></ol>
+  </section>
+  <section id="publications">
+   <h2><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-books"/></svg><span lang="en">Publications</span><span lang="zh-CN">学术论文</span></h2>
+   <article class="paper" id="geofedgnn">
+     <a href="images/geofedgnn.png" class="thumb geofedgnn" data-full data-caption="geofedgnn-caption" aria-label="View geofedgnn figure">
+           <img src="images/geofedgnn.png" alt="AAAI 2027 · geofedgnn" loading="eager" />
+           <span class="enlarge"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-zoom"/></svg></span></a>
+           <template id="geofedgnn-caption"><span lang="en">GeoFedGNN · How three data ownership arrangements change the graph available to each participant.</span><span lang="zh-CN">GeoFedGNN · 三种数据归属方式下，各参与方能看到的城市图。</span> <a class="" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap contributors</a></template>
+     <div class="paper-body">
+      <div class="venue"><b>AAAI 2027</b><span class="vsep"></span><span lang="en">Main Track · Accepted</span><span lang="zh-CN">主会录用</span></div>
+      <h3 lang="en"><a class="" href="https://arxiv.org/abs/2612.13178" target="_blank" rel="noopener noreferrer">GeoFedGNN: Unifying Urban Graph Federation through Ownership-Conditioned Transfer</a></h3>
+      <p class="authors">Minwei Zhao, Guangyu Xiang, <strong>Zhecheng Shi</strong>, Dailuo Zhang, Filip Biljecki, Weiming Zhuang, Qiming Liu, Cai Wu</p>
+      <p class="abstract"><span lang="en">GeoFedGNN helps agencies decide which model components to share based on the features and neighborhoods each agency covers.</span><span lang="zh-CN">当城市数据分散在不同机构和辖区时，我们根据数据归属来确定哪些图模型组件可以联合训练。</span></p>
+      <div class="paper-actions"><a class="paper-link" href="https://arxiv.org/abs/2612.13178" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-file"/></svg><span lang="en">Paper</span><span lang="zh-CN">论文</span></a><a class="paper-link" href="https://github.com/MinweiZhao/GeoFedGNN" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-github"/></svg><span lang="en">Code</span><span lang="zh-CN">代码</span></a><button type="button" class="paper-link bib" data-ref="geofedgnn-bib" aria-haspopup="dialog"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-quote"/></svg>BibTeX</button></div>
+      <template id="geofedgnn-bib">@inproceedings{zhao2027geofedgnn,
+  title = {{GeoFedGNN: Unifying Urban Graph Federation through Ownership-Conditioned Transfer}},
+  author = {Minwei Zhao and Guangyu Xiang and Zhecheng Shi and Dailuo Zhang and Filip Biljecki and Weiming Zhuang and Qiming Liu and Cai Wu},
+  year = {2027},
+  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
+  note = {Accepted, Main Track},
+  url = {https://arxiv.org/abs/2612.13178}
+}</template>
+     </div>
+    </article><article class="paper" id="unidshift">
+     <a href="images/unid.svg" class="thumb unidshift" data-full data-caption="unidshift-caption" aria-label="View unidshift figure">
+           <img src="images/unid.svg" alt="CVPR 2026 · unidshift" loading="lazy" />
+           <span class="enlarge"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-zoom"/></svg></span></a>
+           <template id="unidshift-caption"><span lang="en">UniD-Shift · A schematic of the shared and sensor-specific features used for 3D segmentation.</span><span lang="zh-CN">UniD-Shift · 三维语义分割中的共享特征与传感器私有特征示意图。</span></template>
+     <div class="paper-body">
+      <div class="venue"><b>CVPR 2026</b><span class="vsep"></span>Findings</div>
+      <h3 lang="en"><a class="" href="https://openreview.net/forum?id=6spaFLP0Nw" target="_blank" rel="noopener noreferrer">UniD-Shift: Towards Unified Semantic Segmentation via Interpretable Shared–Private Multimodal Decomposition</a></h3>
+      <p class="authors">Shuai Zhang, <strong>Zhecheng Shi</strong>, Zhuoxiao Li, Jing Ou, Tengxi Wang, Yuan Liu, Wufan Zhao</p>
+      <p class="abstract"><span lang="en">To segment 3D scenes, we separate features shared by cameras and LiDAR from those unique to each sensor.</span><span lang="zh-CN">我们把相机与激光雷达共有的信息和各自独有的信息分开建模，用于三维场景语义分割。</span></p>
+      <div class="paper-actions"><a class="paper-link" href="https://openreview.net/forum?id=6spaFLP0Nw" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-file"/></svg><span lang="en">Paper</span><span lang="zh-CN">论文</span></a><a class="paper-link" href="https://github.com/shuaizhang69/UniD-Shift" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-github"/></svg><span lang="en">Visualizations</span><span lang="zh-CN">可视化</span></a><a class="paper-link" href="https://arxiv.org/pdf/2605.07356" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-book"/></svg>PDF</a><button type="button" class="paper-link bib" data-ref="unidshift-bib" aria-haspopup="dialog"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-quote"/></svg>BibTeX</button></div>
+      <template id="unidshift-bib">@inproceedings{zhang2026unidshift,
+  title = {{UniD-Shift: Towards Unified Semantic Segmentation via Interpretable Shared--Private Multimodal Decomposition}},
+  author = {Shuai Zhang and Zhecheng Shi and Zhuoxiao Li and Jing Ou and Tengxi Wang and Yuan Liu and Wufan Zhao},
+  year = {2026},
+  booktitle = {Findings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition},
+  url = {https://openreview.net/forum?id=6spaFLP0Nw}
+}</template>
+     </div>
+    </article><article class="paper" id="piggnn">
+     <a href="images/flows.svg" class="thumb piggnn" data-full data-caption="piggnn-caption" aria-label="View piggnn figure">
+           <img src="images/flows.svg" alt="Sustainable Cities and Society · piggnn" loading="lazy" />
+           <span class="enlarge"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-zoom"/></svg></span></a>
+           <template id="piggnn-caption"><span lang="en">PIG-GNN · An illustration of the distinct roles that origins, destinations and distance play in commuting.</span><span lang="zh-CN">PIG-GNN · 出发地、目的地与距离对通勤流的不同影响示意图。</span></template>
+     <div class="paper-body">
+      <div class="venue"><b>Sustainable Cities and Society</b><span class="vsep"></span>2026</div>
+      <h3 lang="en"><a class="" href="https://doi.org/10.1016/j.scs.2026.107575" target="_blank" rel="noopener noreferrer">Theory-informed and interpretable graph learning for urban commuting flows</a></h3>
+      <p class="authors">Minwei Zhao, Dailuo Zhang, <strong>Zhecheng Shi</strong>, Cai Wu</p>
+      <p class="abstract"><span lang="en">We model origins and destinations separately to study how distance shapes commuting within and between cities.</span><span lang="zh-CN">我们分别建模通勤的出发地和目的地，研究距离如何影响市内与跨城通勤。</span></p>
+      <div class="paper-actions"><a class="paper-link" href="https://doi.org/10.1016/j.scs.2026.107575" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-file"/></svg><span lang="en">Paper</span><span lang="zh-CN">论文</span></a><a class="paper-link" href="https://urbanmorphology.studio/pdfs/zhao-et-al-2026-pig-gnn-commuting-flows.pdf" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-book"/></svg>PDF</a><button type="button" class="paper-link bib" data-ref="piggnn-bib" aria-haspopup="dialog"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-quote"/></svg>BibTeX</button></div>
+      <template id="piggnn-bib">@article{zhao2026piggnn,
+  title = {{Theory-informed and interpretable graph learning for urban commuting flows}},
+  author = {Minwei Zhao and Dailuo Zhang and Zhecheng Shi and Cai Wu},
+  year = {2026},
+  journal = {Sustainable Cities and Society},
+  volume = {148},
+  pages = {107575},
+  doi = {10.1016/j.scs.2026.107575},
+  url = {https://doi.org/10.1016/j.scs.2026.107575}
+}</template>
+     </div>
+    </article><article class="paper" id="oparl">
+     <a href="images/oparl.svg" class="thumb oparl" data-full data-caption="oparl-caption" aria-label="View oparl figure">
+           <img src="images/oparl.svg" alt="ICIC 2024 · oparl" loading="lazy" />
+           <span class="enlarge"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-zoom"/></svg></span></a>
+           <template id="oparl-caption"><span lang="en">OPARL · A schematic of two policies with different approaches to exploration.</span><span lang="zh-CN">OPARL · 两种策略在探索与利用上的分工示意图。</span></template>
+     <div class="paper-body">
+      <div class="venue"><b>ICIC 2024</b><span class="vsep"></span>pp. 396–406</div>
+      <h3 lang="en"><a class="" href="https://doi.org/10.1007/978-981-97-5581-3_32" target="_blank" rel="noopener noreferrer">Efficient Reinforcement Learning via Decoupling Exploration and Utilization</a></h3>
+      <p class="authors">Jingpu Yang, Helin Wang, Qirui Zhao, <strong>Zhecheng Shi</strong>, Zirui Song, Miao Fang</p>
+      <p class="abstract"><span lang="en">OPARL pairs an optimistic policy that explores new states with a conservative policy that uses what the agent has learned.</span><span lang="zh-CN">OPARL 用乐观策略探索新状态，并用保守策略利用已有经验选择动作。</span></p>
+      <div class="paper-actions"><a class="paper-link" href="https://doi.org/10.1007/978-981-97-5581-3_32" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-file"/></svg><span lang="en">Paper</span><span lang="zh-CN">论文</span></a><a class="paper-link" href="https://arxiv.org/pdf/2312.15965" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-book"/></svg>PDF</a><button type="button" class="paper-link bib" data-ref="oparl-bib" aria-haspopup="dialog"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-quote"/></svg>BibTeX</button></div>
+      <template id="oparl-bib">@inproceedings{yang2024oparl,
+  title = {{Efficient Reinforcement Learning via Decoupling Exploration and Utilization}},
+  author = {Jingpu Yang and Helin Wang and Qirui Zhao and Zhecheng Shi and Zirui Song and Miao Fang},
+  year = {2024},
+  booktitle = {International Conference on Intelligent Computing},
+  pages = {396--406},
+  doi = {10.1007/978-981-97-5581-3_32},
+  url = {https://doi.org/10.1007/978-981-97-5581-3_32}
+}</template>
+     </div>
+    </article>
+  </section>
+  <section id="preprints">
+   <h2><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-file"/></svg><span lang="en">Preprints</span><span lang="zh-CN">预印本</span></h2>
+   <article class="preprint" id="omnifood">
+     
+     <div class="paper-body">
+      <div class="venue"><b>arXiv · 2026</b></div>
+      <h3 lang="en"><a class="" href="https://arxiv.org/abs/2607.08423" target="_blank" rel="noopener noreferrer">OmniFood-Bench: Evaluating VLMs for Nutrient Reasoning and Personalized Health Advice</a></h3>
+      <p class="authors">Qian Jiang, <strong>Zhecheng Shi</strong>, Jingpu Yang, Zirui Song, Miao Fang</p>
+      
+      <div class="paper-actions"><a class="paper-link" href="https://arxiv.org/abs/2607.08423" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-file"/></svg><span lang="en">Paper</span><span lang="zh-CN">论文</span></a><button type="button" class="paper-link bib" data-ref="omnifood-bib" aria-haspopup="dialog"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-quote"/></svg>BibTeX</button></div>
+      <template id="omnifood-bib">@misc{jiang2026omnifood,
+  title = {{OmniFood-Bench: Evaluating VLMs for Nutrient Reasoning and Personalized Health Advice}},
+  author = {Qian Jiang and Zhecheng Shi and Jingpu Yang and Zirui Song and Miao Fang},
+  year = {2026},
+  eprint = {2607.08423},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2607.08423}
+}</template>
+     </div>
+    </article><article class="preprint" id="textalign">
+     
+     <div class="paper-body">
+      <div class="venue"><b>arXiv · 2026</b></div>
+      <h3 lang="en"><a class="" href="https://arxiv.org/abs/2605.19320" target="_blank" rel="noopener noreferrer">TextAlign: Preference Alignment for Text Rendering with Hierarchical Rewards</a></h3>
+      <p class="authors">Mingxuan Cui, Jingpu Yang, Fengxian Ji, Qian Jiang, <strong>Zhecheng Shi</strong>, Jiaming Wang, Zirui Song, Zhuohan Xie, Fajri Koto, Xiuying Chen</p>
+      
+      <div class="paper-actions"><a class="paper-link" href="https://arxiv.org/abs/2605.19320" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-file"/></svg><span lang="en">Paper</span><span lang="zh-CN">论文</span></a><button type="button" class="paper-link bib" data-ref="textalign-bib" aria-haspopup="dialog"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-quote"/></svg>BibTeX</button></div>
+      <template id="textalign-bib">@misc{cui2026textalign,
+  title = {{TextAlign: Preference Alignment for Text Rendering with Hierarchical Rewards}},
+  author = {Mingxuan Cui and Jingpu Yang and Fengxian Ji and Qian Jiang and Zhecheng Shi and Jiaming Wang and Zirui Song and Zhuohan Xie and Fajri Koto and Xiuying Chen},
+  year = {2026},
+  eprint = {2605.19320},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2605.19320}
+}</template>
+     </div>
+    </article><article class="preprint" id="mmac">
+     
+     <div class="paper-body">
+      <div class="venue"><b>arXiv · 2024</b></div>
+      <h3 lang="en"><a class="" href="https://arxiv.org/html/2404.18074v3" target="_blank" rel="noopener noreferrer">MMAC-Copilot: Multi-modal Agent Collaboration Copilot</a></h3>
+      <p class="authors">Zirui Song, Yaohang Li, Meng Fang, Yanda Li, Zhenhao Chen, Yuan Huang, <strong>Zhecheng Shi</strong>, Xiuying Chen, Ling Chen</p>
+      
+      <div class="paper-actions"><a class="paper-link" href="https://arxiv.org/html/2404.18074v3" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-file"/></svg><span lang="en">Paper</span><span lang="zh-CN">论文</span></a><button type="button" class="paper-link bib" data-ref="mmac-bib" aria-haspopup="dialog"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-quote"/></svg>BibTeX</button></div>
+      <template id="mmac-bib">@misc{song2024mmac,
+  title = {{MMAC-Copilot: Multi-modal Agent Collaboration Copilot}},
+  author = {Zirui Song and Yaohang Li and Meng Fang and Yanda Li and Zhenhao Chen and Yuan Huang and Zhecheng Shi and Xiuying Chen and Ling Chen},
+  year = {2024},
+  eprint = {2404.18074},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/html/2404.18074v3}
+}</template>
+     </div>
+    </article>
+  </section>
+  <section id="projects">
+   <h2><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-project"/></svg><span lang="en">Current Projects</span><span lang="zh-CN">在研项目</span></h2>
+   <div class="record">
+    <h3><span lang="en">FedXManip-Bench</span><span lang="zh-CN">FedXManip-Bench 跨机械臂任务迁移基准</span></h3>
+    <p><span lang="en">Can a robot learn a task it has never practiced? I compare federated training with directly reusing another arm’s policy. Each policy starts from the same scene, so we can identify trials where only joint training succeeds.</span><span lang="zh-CN">机械臂能否完成本地数据中从未出现过的任务？我让联邦训练得到的策略与其他机械臂的现成策略从同一场景出发，逐次比较哪些任务只有联合训练后才能完成。</span></p>
+   </div>
+   <div class="record">
+    <h3><span lang="en">Federated Visual World Models</span><span lang="zh-CN">跨机器人联邦视觉世界模型</span></h3>
+    <p><span lang="en">I study how well a model trained across robots can predict what a new robot will see after it acts. On RoboNet, I test which parts of the model can be shared and which need to adapt to each robot’s controls.</span><span lang="zh-CN">我研究在多种机器人上共同训练的模型，能否预测新机器人执行动作后的视觉变化。我在 RoboNet 上比较哪些模型组件适合共享，哪些需要适配各机器人的控制方式。</span></p>
+   </div>
+  </section>
+  <section id="education">
+   <h2><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-cap"/></svg><span lang="en">Education</span><span lang="zh-CN">教育背景</span></h2>
+   <div class="record"><div class="record-title"><h3><a class="" href="https://english.neu.edu.cn/" target="_blank" rel="noopener noreferrer"><span lang="en">Northeastern University</span><span lang="zh-CN">东北大学</span></a></h3><span><span lang="en">Sep 2022 – Jun 2026</span><span lang="zh-CN">2022.09 – 2026.06</span></span></div><p><span lang="en">B.Eng. in Computer Science and Technology</span><span lang="zh-CN">计算机科学与技术专业，工学学士</span></p></div>
+  </section>
+  <section id="experience">
+   <h2><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-work"/></svg><span lang="en">Experience</span><span lang="zh-CN">工作与科研经历</span></h2>
+   <div class="record"><div class="record-title"><h3>MatNgine</h3><span><span lang="en">Jul 2026 – Present</span><span lang="zh-CN">2026.07 – 至今</span></span></div><p><span lang="en">Robotics Algorithm Engineer · Dexterous hands and robot manipulation</span><span lang="zh-CN">机器人算法工程师 · 灵巧手研发与机器人操作</span></p></div>
+   <div class="record"><div class="record-title"><h3><a class="" href="https://urbanmorphology.studio/members/09-zhe-cheng.html" target="_blank" rel="noopener noreferrer">Urban Morphology Studio</a><span lang="en">, HKUST (Guangzhou)</span><span lang="zh-CN">，香港科技大学（广州）</span></h3><span><span lang="en">Jan 2026 – Jun 2026</span><span lang="zh-CN">2026.01 – 2026.06</span></span></div><p><span lang="en">Research Assistant · Urban graph neural networks and diffusion model interpretability</span><span lang="zh-CN">研究助理 · 城市图神经网络与扩散模型可解释性</span></p></div>
+   <div class="record"><div class="record-title"><h3>AI4CITY Lab<span lang="en">, HKUST (Guangzhou)</span><span lang="zh-CN">，香港科技大学（广州）</span></h3><span><span lang="en">Sep 2025 – Dec 2025</span><span lang="zh-CN">2025.09 – 2025.12</span></span></div><p><span lang="en">Research Assistant · Outdoor point cloud segmentation and multimodal fusion</span><span lang="zh-CN">研究助理 · 室外点云语义分割与多模态融合</span></p></div>
+  </section>
+  <section id="honors">
+   <h2><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-award"/></svg><span lang="en">Honors &amp; Awards</span><span lang="zh-CN">荣誉与奖项</span></h2>
+   <ul class="awards">
+     <li><span lang="en"><strong>National First Prize</strong>, RoboCom CAIP Algorithm Track</span><span lang="zh-CN">RoboCom CAIP 算法赛道 · <strong>国家一等奖</strong></span></li>
+     <li><span lang="en"><strong>National Second Prize</strong>, Lanqiao Cup Programming Competition</span><span lang="zh-CN">蓝桥杯程序设计竞赛 · <strong>国家二等奖</strong></span></li>
+     <li><span lang="en"><strong>Gold Medal</strong>, China Collegiate Programming Contest, Hebei Regional Contest</span><span lang="zh-CN">中国大学生程序设计竞赛（CCPC）河北省赛 · <strong>金牌</strong></span></li>
+     <li><span lang="en"><strong>Second-Class Scholarship</strong>, Northeastern University (top 3%)</span><span lang="zh-CN">东北大学 · <strong>校二等奖学金</strong>（前 3%）</span></li>
+   </ul>
+  </section>
+  <section id="contact">
+   <h2><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-mail"/></svg><span lang="en">Contact</span><span lang="zh-CN">联系我</span></h2>
+   <p><span lang="en">If you’re working on robot learning, federated learning or 3D perception, I’d love to hear about your work.</span><span lang="zh-CN">欢迎和我交流机器人学习、联邦学习或三维感知方面的研究与合作。</span></p>
+   <div class="contact-line"><a href="mailto:finkery@gmail.com">finkery@gmail.com</a>
+    <button class="plain" id="copy-email" data-value="finkery@gmail.com"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-copy"/></svg><span lang="en">Copy email</span><span lang="zh-CN">复制邮箱</span></button>
+   </div>
+  </section>
+  <footer>
+    <span>© 2026 Zhecheng Shi</span>
+    <a href="#top"><span lang="en">Back to top</span><span lang="zh-CN">返回顶部</span></a>
+  </footer>
+ </main>
+</div>
+<dialog id="viewer" aria-labelledby="caption">
+  <button type="button" class="close square" data-dismiss aria-label="Close"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-close"/></svg></button>
+  <img id="figure" alt="">
+  <div id="caption"></div>
+</dialog>
+<dialog id="citation" aria-labelledby="cite-title">
+  <div class="dialog-title">
+    <h2 id="cite-title"><span lang="en">Cite this paper</span><span lang="zh-CN">引用论文</span></h2>
+    <button type="button" class="close square" data-dismiss aria-label="Close"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-close"/></svg></button>
+  </div>
+  <pre tabindex="0"><code id="entry"></code></pre>
+  <div class="cite-actions">
+    <a id="download" href="#" download="citation.bib"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-file"/></svg><span lang="en">Download .bib</span><span lang="zh-CN">下载 .bib</span></a>
+    <button id="copy-cite"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-copy"/></svg><span lang="en">Copy BibTeX</span><span lang="zh-CN">复制 BibTeX</span></button>
+  </div>
+</dialog>
+<div role="status" id="feedback" aria-live="polite"></div>
+</body></html>
